@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! StarBSD packaging and system integration
 //!
 //! Subsystem component of SigmaOS following core architectural principles:
