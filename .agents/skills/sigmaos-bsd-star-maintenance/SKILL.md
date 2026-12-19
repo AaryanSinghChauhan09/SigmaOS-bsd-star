@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-star-maintenance
-description: Maintain SigmaOS-bsd-star (system): SigmaOS BSD Star - Astronomy and science BSD with precision timer support
+description: "Maintain SigmaOS-bsd-star (system): SigmaOS BSD Star - Astronomy and science BSD with precision timer support"
 ---
 
 # SigmaOS-bsd-star Maintenance & Parity Skill
