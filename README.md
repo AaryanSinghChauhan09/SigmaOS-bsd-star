@@ -1,6 +1,6 @@
 # SigmaOS-bsd-star
 
-- **Description:** SigmaOS BSD Star - Astronomy and science BSD with precision timer support
+- **Description:** BSD Star - Astronomy and science BSD with precision timer support
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~130 non-empty LOC
 - **Tests:** inline/unit tests detected

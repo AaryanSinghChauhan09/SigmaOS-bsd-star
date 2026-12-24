@@ -1,6 +1,6 @@
 # SigmaOS-bsd-star Component Wiki
 
-SigmaOS BSD Star - Astronomy and science BSD with precision timer support
+BSD Star - Astronomy and science BSD with precision timer support
 
 ## Component contract
 

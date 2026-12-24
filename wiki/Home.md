@@ -1,10 +1,10 @@
 # SigmaOS-bsd-star
 
-SigmaOS BSD Star - Astronomy and science BSD with precision timer support
+BSD Star - Astronomy and science BSD with precision timer support
 
 ## Overview
 
-`SigmaOS-bsd-star` — SigmaOS BSD Star - Astronomy and science BSD with precision timer support. It follows the fleet-wide
+`SigmaOS-bsd-star` — BSD Star - Astronomy and science BSD with precision timer support. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

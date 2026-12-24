@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-bsd-star
-- **Description:** SigmaOS BSD Star - Astronomy and science BSD with precision timer support
+- **Description:** BSD Star - Astronomy and science BSD with precision timer support
 - **Implementation:** Rust — 1 source file(s), ~130 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1

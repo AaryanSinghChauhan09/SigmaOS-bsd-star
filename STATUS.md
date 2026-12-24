@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS BSD Star - Astronomy and science BSD with precision timer support
+- **Description:** BSD Star - Astronomy and science BSD with precision timer support
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bsd-star` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

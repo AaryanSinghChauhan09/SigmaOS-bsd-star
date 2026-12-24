@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-star` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-bsd-star` |
 | **Kebab** | `bsd-star` |
-| **Description** | SigmaOS BSD Star - Astronomy and science BSD with precision timer support |
+| **Description** | BSD Star - Astronomy and science BSD with precision timer support |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

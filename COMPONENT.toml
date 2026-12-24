@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bsd-star"
-description = "SigmaOS BSD Star - Astronomy and science BSD with precision timer support"
+description = "BSD Star - Astronomy and science BSD with precision timer support"
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"
